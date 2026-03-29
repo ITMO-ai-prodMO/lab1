@@ -1,0 +1,17 @@
+[
+  {
+    "function": "Quadratic-6D-good",
+    "epsilon_plot": "epsilon_dynamics_quadratic_6d_good.png",
+    "value_gap_plot": "value_gap_quadratic_6d_good.png"
+  },
+  {
+    "function": "Quadratic-4D-bad",
+    "epsilon_plot": "epsilon_dynamics_quadratic_4d_bad.png",
+    "value_gap_plot": "value_gap_quadratic_4d_bad.png"
+  },
+  {
+    "function": "Rosenbrock-3D",
+    "epsilon_plot": "epsilon_dynamics_rosenbrock_3d.png",
+    "value_gap_plot": "value_gap_rosenbrock_3d.png"
+  }
+]
